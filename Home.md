@@ -14,8 +14,7 @@ Publisher ID is the identifier of a developer's identity in Arrkii's advertising
  
 **Step 2 Load the Arrkii SDK package & configure the AndroidManifest.xml file**   
 Copy the SDK's jar(and any .so) file(s) to your Android project & configurate the Manifest.xml file by adding the following code:    
-1. All content in file: permissions.txt    
-2. All content in file: components.txt    
+1. content(s) in file: AndroidManifest.xml (in SDK Package) 
     
     
 **Step 3 Initialization**     
