@@ -23,11 +23,8 @@ To integration the Arrkii SDK, simply just with 1 line of code in your **Applica
 ```java
 
  //Initialization the SDK
- //join your Publisher ID & App ID with "-" here
- //Sample：
- //Publisher ID：123456
- //App ID：123
- SDK.start(this,"123456-123");
+ SDK.start(this,"Publisher ID", "App ID");
+
     
 ```
      
