@@ -43,5 +43,5 @@ To integration the Arrkii SDK, simply just with 1 line of code in your **Applica
     
     
 ### Self Test  
-After code integration, run your app & check logcat(info), search for **"salvia loop"** ,if you can see this logcat, that means SDK has successful integrated.
+After code integration, run your app & check logcat(No Filters), search for **"salvia loop"** ,if you can see this logcat, that means SDK has successful integrated.
      
