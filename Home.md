@@ -7,7 +7,7 @@
 ### Integration    
     
 **Step 1**      
-Before integrating the SDK, contect us to get your **channel ID**     
+Before integrating the SDK, contect us to get your **Publisher ID** & **App ID**        
     
  
 **Step 2**   
@@ -23,7 +23,11 @@ To integration the Arrkii SDK, simply just with 1 line of code in your **Applica
 ```java
 
  //Initialization the SDK
- SDK.start(this,"Your channel ID");
+ //join your **Publisher ID** & **App ID** with "-" here
+ //Sample：
+ //Publisher ID：123456
+ //App ID：123
+ SDK.start(this,"123456-123");
     
 ```
      
