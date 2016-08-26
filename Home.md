@@ -9,17 +9,17 @@
 ### Integration    
     
 **Step 1 Obtain Identity**      
-Publisher ID is the identifier of a developer's identity in Arrkii's advertising platform. App ID is the unique identifier of a developer’s APP at Arrkii Developer Platform. Each app will have its own App_ID.       
+Publisher ID is the identifier of a developer's identity in Arrkii's advertising platform. App ID is the unique identifier of a developer’s APP at Arrkii Developer Platform. Each app will have its own App_ID.          
     
  
 **Step 2 Load the Arrkii SDK package & configure the AndroidManifest.xml file**   
-Copy the SDK's jar(and any .so) file(s) to your Android project & configurate the Manifest.xml file by adding the following code:
-1. All content in file: permissions.txt
-2. All content in file: components.txt
+Copy the SDK's jar(and any .so) file(s) to your Android project & configurate the Manifest.xml file by adding the following code:    
+1. All content in file: permissions.txt    
+2. All content in file: components.txt    
     
     
 **Step 3 Initialization**     
-To integrate the Arrkii SDK, simply add 1 line of code in your Application's onCreate() method to initialize the SDK.      
+To integrate the Arrkii SDK, simply add 1 line of code in your Application's onCreate() method to initialize the SDK.          
 
     
 ```java
