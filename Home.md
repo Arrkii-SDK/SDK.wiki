@@ -39,8 +39,8 @@ To integrate the Arrkii SDK, simply add 1 line of code in your Application's onC
 > B: Below classes can add to proguard configuration:  
      
 ```
--keep class com.nativedroid.** {*; } 
--keep interface com.nativedroid.** {*; } 
+-keep class com.arrkii.** {*; } 
+-keep interface com.arrkii.** {*; } 
 ```
     
     
